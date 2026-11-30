@@ -1,0 +1,37 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+dist-ssr/
+target/
+
+# Local databases
+*.mv.db
+*.trace.db
+
+# Local uploads
+/backend/uploads/recipes/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+*.local
+
+# Logs
+logs/
+*.log
+
+# IDE settings
+.idea/
+*.iml
+.vscode/*
+!.vscode/extensions.json
+
+# Archives
+*.zip
+
+# Operating system
+.DS_Store
+Thumbs.db
